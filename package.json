@@ -4,7 +4,7 @@
   "description": "Completion, hovers and a live connection to KivaDB for .kva files: run the command under the cursor, complete existing keys.",
   "version": "1.0.0",
   "publisher": "fomadev",
-  "license": "SEE LICENSE IN LICENSE",
+  "license": "MIT",
   "icon": "images/icon.png",
   "homepage": "https://github.com/fomadev/kiva-tools#readme",
   "repository": {
